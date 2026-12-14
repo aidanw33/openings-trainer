@@ -1,10 +1,11 @@
 # Openings Trainer
 
 A local, in-browser trainer for learning chess openings.
-It covers two repertoires, and you switch between them with the picker in the top bar:
+It covers three repertoires, and you switch between them with the picker in the top bar:
 
 - **Caro-Kann Defence**, played as Black.
 - **Vienna Game**, played as White.
+- **Modern Defence**, played as Black against 1.e4.
 
 The computer plays the other side and picks from many different variations.
 You have to find your repertoire move.
@@ -138,6 +139,13 @@ That doesn't matter for personal use, but if you distribute the app with the eng
 | Gambit accepted and 3...d6: 3...exf4 4.e5 Ng8, the 4...Ng4? and 4...Nh5? traps, 3...d6 4.Nf3 | 4 |
 | 2...Nc6 (and 2...Bc5) 3.Bc4: 4.d3 Bc5 5.f4 with 7.Na4, the 6...Ng4 7.Ng5 trick and the 5...Ng4? trap, 4...Bb4, 4...Na5, 2...Bc5 move order | 6 |
 | 3...Bc5 4.Qg4: 4...Qf6 5.Nd5 (with 7...Qd4? and 7...h5!), 4...Nf6? with the Qxf7# trap, 4...g6 | 5 |
+
+### Modern Defence (Black)
+
+The 10 lines start with 1.e4 g6 and cover five White setups, with two drills each.
+Practise queenside expansion against 4.Be3, 4.f4 and 4.Nf3, then learn how to challenge the pawn centres after 3.c3 and 3.c4.
+The early 2.Nf3 move order also leads back to the classical setup.
+Run `npm run engine-check -- --opening modern` to check this repertoire alone.
 
 The lines are hand-written from standard opening theory (not copied from a specific book) and checked with Stockfish for outright mistakes.
 The Vienna does not cover 2...d6 or 2...Bb4 yet.
